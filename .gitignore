@@ -1,0 +1,33 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+
+# SQLite data and backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backups/
+
+# Generated and temporary work
+.tmp/
+tmp*/
+.smartmess*/
+report_work/
+presentation_output/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Project report documents are kept outside the app source repository
+SmartMess_Minor_Project_Report*.docx

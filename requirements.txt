@@ -1,0 +1,2 @@
+# Optional dependency for QR image generation. The text access code still works without it.
+qrcode[pil]>=7.4
